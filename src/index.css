@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #fffcf6 0%, #edf1f9 100%);
+  background-attachment: fixed;
+  color: #0f172a;
+  -webkit-tap-highlight-color: transparent;
+}
+#root {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fffcf6 0%, #edf1f9 100%);
+  background-attachment: fixed;
+}
+input, select, textarea, button {
+  font-family: inherit;
+}
